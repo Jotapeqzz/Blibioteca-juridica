@@ -1,4 +1,3 @@
-// Materiais de exemplo (aparecem na primeira vez que o site abre)
 const EXEMPLO_MATERIAIS = [
   {id:1,titulo:"Constituição Federal de 1988 (texto atualizado)",disciplina:"Direito Constitucional",periodo:"1º período",tipo:"Legislação",autor:"Planalto",link:"https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",descricao:"Texto oficial completo, para consulta e marcação.",util:14,data:"2026-11-02"},
   {id:2,titulo:"Código Civil (texto compilado)",disciplina:"Direito Civil",periodo:"2º período",tipo:"Legislação",autor:"Planalto",link:"https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",descricao:"Lei 10.406/2002 com todas as alterações.",util:11,data:"2026-11-02"},

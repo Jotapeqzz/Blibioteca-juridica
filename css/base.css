@@ -38,3 +38,47 @@ textarea{min-height:110px;resize:vertical}
 .botao[aria-pressed="true"]{background:var(--marca);border-color:var(--marca-escura);color:var(--texto)}
 
 .rodape{margin-top:3rem;padding:1.5rem 0 2.5rem;color:var(--cinza);font-size:.9rem;border-top:1px solid var(--linha)}
+
+img, video { max-width: 100%; height: auto; }
+body { -webkit-text-size-adjust: 100%; overflow-wrap: break-word; }
+.cartao h3, .pedido h3, .respostas li { overflow-wrap: anywhere; }
+input, select, textarea { font-size: 1rem; }
+
+@media (max-width: 900px) {
+  body .hero { padding-top: 2rem; }
+  body .passos { gap: 1.5rem; }
+}
+
+@media (max-width: 640px) {
+  body .container { width: calc(100% - 1.5rem); }
+
+  body .barra { flex-direction: column; align-items: flex-start; gap: .25rem; padding: .75rem 0 .5rem; }
+  body .topo nav { width: 100%; gap: 0 1.1rem; }
+  body .topo nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0; }
+
+  body h2 { font-size: 1.35rem; }
+  body .hero { padding: 1.5rem 0 .5rem; }
+  body .hero .lead { font-size: 1.05rem; }
+  body .secao { margin: 1.75rem 0; }
+  body .pagina { padding-top: 1.25rem; }
+  body .bloco, body .formulario, body .pedido, body .filtros { padding: 1rem; }
+
+  body .busca { flex-direction: column; }
+  body .busca input { flex: none; width: 100%; }
+  body .busca .botao { width: 100%; }
+
+  body .filtros .botao { width: 100%; }
+
+  body .grade { gap: 1rem; }
+  body .cartao { padding: 1rem; }
+  body .acoes .botao { flex: 1 1 auto; }
+  body .botao, body .botao.pequeno { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; }
+  body .botao.pequeno { padding: .4rem .9rem; }
+
+  body .pedido summary { padding: .6rem 0; }
+  body .pedido form { max-width: none; }
+}
+
+@media (max-width: 360px) {
+  body .acoes .botao { flex-basis: 100%; }
+}

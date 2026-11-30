@@ -1,10 +1,8 @@
-// ===== Listas fixas =====
 const DISCIPLINAS = ["Direito Administrativo","Direito Civil","Direito Constitucional","Direito do Trabalho","Direito Empresarial","Direito Penal","Direito Tributário","Processo Civil"];
 const TIPOS = ["Resumo","Vídeo","Modelo de peça","Prova antiga","Legislação","Link"];
 const PERIODOS = Array.from({length:10}, (_, i) => (i + 1) + "º período");
 const CH = {mat:"bib_materiais", ped:"bib_pedidos", fav:"bib_favoritos", util:"bib_uteis"};
 
-// ===== Armazenamento =====
 function ler(chave, padrao){
   try { const v = JSON.parse(localStorage.getItem(chave)); return v === null ? padrao : v; }
   catch (e) { return padrao; }
@@ -15,7 +13,6 @@ function iniciarDados(){
   if (localStorage.getItem(CH.ped) === null) gravar(CH.ped, EXEMPLO_PEDIDOS);
 }
 
-// ===== Utilidades =====
 function criar(tag, classe, texto){
   const el = document.createElement(tag);
   if (classe) el.className = classe;
@@ -35,7 +32,6 @@ function setErro(id, msg, campo){
   if (campo) campo.classList.toggle("invalido", msg !== "");
 }
 
-// ===== Útil e favoritos =====
 function alternarUtil(id){
   const mats = ler(CH.mat, []), uteis = ler(CH.util, []);
   const m = mats.find((x) => x.id === id);
@@ -49,7 +45,6 @@ function alternarFavorito(id){
   gravar(CH.fav, favs.includes(id) ? favs.filter((x) => x !== id) : favs.concat(id));
 }
 
-// ===== Cartão de material (usado em várias páginas) =====
 function criarCartao(m, aoMudar){
   const art = criar("article", "cartao");
   const topo = criar("div", "cartao-topo");
