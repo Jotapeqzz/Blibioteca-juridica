@@ -1,0 +1,14 @@
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:1.25rem;margin:1.25rem 0}
+.cartao{background:var(--branco);border:1px solid var(--linha);border-left:5px solid var(--verde2);border-radius:4px;padding:1.1rem 1.2rem;display:flex;flex-direction:column}
+.cartao-topo{display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin-bottom:.5rem}
+.etiqueta{background:var(--marca);font-weight:600;font-size:.85rem;padding:.05rem .55rem;border-radius:3px}
+.info{color:var(--cinza);font-size:.9rem}
+.descricao{flex:1}
+.acoes{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-top:.5rem}
+
+.filtros{background:var(--branco);border:1px solid var(--linha);border-radius:4px;padding:1rem 1.2rem;margin:1.25rem 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.9rem;align-items:end}
+.filtros .campo{margin:0}
+
+.vazio{background:var(--branco);border:1px dashed var(--cinza);border-radius:4px;padding:1.5rem;text-align:center}
+.aviso-ok{background:#eef7f2;border:2px solid var(--ok);border-radius:4px;padding:1rem 1.2rem;margin:1rem 0}
+.aviso-ok h3{color:var(--ok)}

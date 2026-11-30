@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Materiais - Biblioteca Jurídica</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/paginas.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container barra">
+      <a class="logo" href="index.html">Biblioteca <mark>Jurídica</mark></a>
+      <nav aria-label="Principal"><a href="index.html">Início</a><a href="materiais.html" aria-current="page">Materiais</a><a href="enviar.html">Enviar material</a><a href="pedidos.html">Pedidos</a><a href="favoritos.html">Favoritos</a></nav>
+    </div>
+  </header>
+  <main class="container">
+    <div class="pagina">
+      <h1>Materiais</h1>
+      <form class="filtros" onsubmit="return false" role="search">
+        <div class="campo"><label for="busca">Buscar</label><input type="search" id="busca" placeholder="Título, autor ou assunto"></div>
+        <div class="campo"><label for="disciplina">Disciplina</label><select id="disciplina"></select></div>
+        <div class="campo"><label for="periodo">Período</label><select id="periodo"></select></div>
+        <div class="campo"><label for="tipo">Tipo</label><select id="tipo"></select></div>
+        <div class="campo"><label for="ordem">Ordenar por</label>
+          <select id="ordem"><option value="uteis">Mais úteis</option><option value="recentes">Mais recentes</option></select></div>
+        <button type="button" id="limpar" class="botao claro">Limpar filtros</button>
+      </form>
+      <p id="contagem" class="info" aria-live="polite"></p>
+      <div id="lista" class="grade"></div>
+    </div>
+  </main>
+  <footer class="rodape">
+    <div class="container"><p>Projeto acadêmico de Desenvolvimento Front-End. Os dados ficam salvos apenas neste navegador.</p></div>
+  </footer>
+  <script src="js/exemplos.js"></script>
+  <script src="js/comum.js"></script>
+  <script src="js/materiais.js"></script>
+</body>
+</html>

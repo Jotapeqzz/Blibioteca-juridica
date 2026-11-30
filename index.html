@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Início - Biblioteca Jurídica</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/paginas.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container barra">
+      <a class="logo" href="index.html">Biblioteca <mark>Jurídica</mark></a>
+      <nav aria-label="Principal"><a href="index.html" aria-current="page">Início</a><a href="materiais.html">Materiais</a><a href="enviar.html">Enviar material</a><a href="pedidos.html">Pedidos</a><a href="favoritos.html">Favoritos</a></nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <h1>Todo o material de estudo de <mark>Direito</mark> em um só lugar.</h1>
+      <p class="lead">Chega de procurar resumos em grupos de WhatsApp. Busque, salve e compartilhe com a turma.</p>
+      <form class="busca" action="materiais.html" method="get" role="search">
+        <input type="search" id="busca-home" name="busca" aria-label="Buscar material" placeholder="Ex.: teoria do crime, petição inicial">
+        <button type="submit" class="botao">Buscar</button>
+      </form>
+    </section>
+
+    <section class="secao">
+      <h2>Mais úteis da turma</h2>
+      <div id="destaques" class="grade"></div>
+      <a href="materiais.html">Ver todos os materiais</a>
+    </section>
+
+    <section class="secao">
+      <h2>Como funciona</h2>
+      <div class="passos">
+        <div><h3>Procure</h3><p>Filtre por disciplina, período e tipo de material.</p></div>
+        <div><h3>Compartilhe</h3><p>Enviou um resumo ou modelo? Cadastre para a turma toda usar.</p></div>
+        <div><h3>Peça o que falta</h3><p>Não achou? Abra um pedido e a turma responde.</p></div>
+      </div>
+    </section>
+  </main>
+  <footer class="rodape">
+    <div class="container"><p>Projeto acadêmico de Desenvolvimento Front-End. Os dados ficam salvos apenas neste navegador.</p></div>
+  </footer>
+  <script src="js/exemplos.js"></script>
+  <script src="js/comum.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

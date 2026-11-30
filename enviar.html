@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enviar material - Biblioteca Jurídica</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/paginas.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container barra">
+      <a class="logo" href="index.html">Biblioteca <mark>Jurídica</mark></a>
+      <nav aria-label="Principal"><a href="index.html">Início</a><a href="materiais.html">Materiais</a><a href="enviar.html" aria-current="page">Enviar material</a><a href="pedidos.html">Pedidos</a><a href="favoritos.html">Favoritos</a></nav>
+    </div>
+  </header>
+  <main class="container">
+    <div class="pagina">
+      <h1>Enviar material</h1>
+      <p>Compartilhe um resumo, modelo, prova ou link com a turma.</p>
+      <div id="aviso" class="aviso-ok" hidden>
+        <h3>Material enviado</h3>
+        <p>Obrigado por ajudar a turma. <a href="materiais.html">Ver na lista de materiais</a></p>
+      </div>
+      <form id="form-envio" class="formulario" novalidate>
+        <div class="campo"><label for="titulo">Título</label><input type="text" id="titulo"><span class="erro" id="erro-titulo"></span></div>
+        <div class="campo"><label for="disciplina">Disciplina</label><select id="disciplina"></select><span class="erro" id="erro-disciplina"></span></div>
+        <div class="campo"><label for="periodo">Período</label><select id="periodo"></select><span class="erro" id="erro-periodo"></span></div>
+        <div class="campo"><label for="tipo">Tipo de material</label><select id="tipo"></select><span class="erro" id="erro-tipo"></span></div>
+        <div class="campo"><label for="autor">Seu nome</label><input type="text" id="autor" autocomplete="name"><span class="erro" id="erro-autor"></span></div>
+        <div class="campo"><label for="link">Link (opcional)</label><input type="url" id="link" placeholder="https://"><span class="erro" id="erro-link"></span></div>
+        <div class="campo"><label for="descricao">Descrição</label><textarea id="descricao" maxlength="300"></textarea><span class="dica">Conte o que tem no material, em até 300 caracteres.</span><span class="erro" id="erro-descricao"></span></div>
+        <button type="submit" class="botao">Enviar material</button>
+      </form>
+    </div>
+  </main>
+  <footer class="rodape">
+    <div class="container"><p>Projeto acadêmico de Desenvolvimento Front-End. Os dados ficam salvos apenas neste navegador.</p></div>
+  </footer>
+  <script src="js/exemplos.js"></script>
+  <script src="js/comum.js"></script>
+  <script src="js/enviar.js"></script>
+</body>
+</html>

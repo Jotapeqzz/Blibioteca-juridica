@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pedidos - Biblioteca Jurídica</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/componentes.css">
+  <link rel="stylesheet" href="css/paginas.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container barra">
+      <a class="logo" href="index.html">Biblioteca <mark>Jurídica</mark></a>
+      <nav aria-label="Principal"><a href="index.html">Início</a><a href="materiais.html">Materiais</a><a href="enviar.html">Enviar material</a><a href="pedidos.html" aria-current="page">Pedidos</a><a href="favoritos.html">Favoritos</a></nav>
+    </div>
+  </header>
+  <main class="container">
+    <div class="pagina">
+      <h1>Pedidos de material</h1>
+      <p>Não achou o que precisa? Peça para a turma.</p>
+      <form id="form-pedido" class="formulario" novalidate>
+        <div class="campo"><label for="disciplina">Disciplina</label><select id="disciplina"></select><span class="erro" id="erro-disciplina"></span></div>
+        <div class="campo"><label for="titulo">O que você procura?</label><input type="text" id="titulo" placeholder="Ex.: resumo de contratos para a prova"><span class="erro" id="erro-titulo"></span></div>
+        <div class="campo"><label for="autor">Seu nome</label><input type="text" id="autor" autocomplete="name"><span class="erro" id="erro-autor"></span></div>
+        <button type="submit" class="botao">Publicar pedido</button>
+      </form>
+      <h2 style="margin-top:2rem">Pedidos da turma</h2>
+      <div id="lista-pedidos"></div>
+    </div>
+  </main>
+  <footer class="rodape">
+    <div class="container"><p>Projeto acadêmico de Desenvolvimento Front-End. Os dados ficam salvos apenas neste navegador.</p></div>
+  </footer>
+  <script src="js/exemplos.js"></script>
+  <script src="js/comum.js"></script>
+  <script src="js/pedidos.js"></script>
+</body>
+</html>
