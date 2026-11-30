@@ -110,4 +110,8 @@ Para voltar ao estado inicial, abra o console do navegador (F12) e rode `localSt
 
 ## Equipe
 
-Iasmim Sales, Iago Vinicius, João Pedro Gonçalves De Lima, Marcos Gabriel e Miguel Victor.
+* Iago Vinicius Bandeira dos Santos – 01902233
+* Iasmim Sales Rodrigues – 01908397
+* João Pedro Gonçalves de Lima – 01898161
+* Marcos Gabriel Rocha Galvão – 01893934
+* Miguel Victor de Oliveira Santos – 01886134
